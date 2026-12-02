@@ -1,5 +1,7 @@
 # ApplyReady SA
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/nelisiwe04/ApplyReadySA)
+
 ApplyReady SA is a student-focused web app prototype for helping TUT students organize bursary and internship applications.
 
 ## Development preview
