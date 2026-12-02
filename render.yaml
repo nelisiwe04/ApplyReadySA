@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: applyready-sa-demo
+    runtime: docker
+    plan: 0.5c-512mb
+    region: frankfurt
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: APPLYREADY_HOST
+        value: 0.0.0.0
+      - key: APPLYREADY_DB
+        value: /data/applyready.db
+      - key: APPLYREADY_SECURE_COOKIE
+        value: "1"
+    disk:
+      name: applyready-data
+      mountPath: /data
+      sizeGB: 1
+
