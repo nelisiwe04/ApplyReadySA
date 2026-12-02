@@ -23,12 +23,12 @@ This is a coursework deployment starter, not a hardened public service. The buil
 
 ## Deploying to a specific provider
 
-1. Create or push this project to a GitHub repository.
-2. Sign in to Render and create a new Blueprint using that repository. Render reads `render.yaml` to configure the Docker service, Frankfurt region, health check, environment, and `/data` disk.
+1. Open the **Deploy to Render** button in the project README, or connect `nelisiwe04/ApplyReadySA` as a new Blueprint in Render.
+2. Sign in to Render. It reads `render.yaml` to configure the Docker service, Frankfurt region, health check, environment, and `/data` disk.
 3. Review the paid service and disk charges in Render before creating the service.
 4. After the deploy is healthy, use the public `onrender.com` URL Render assigns to share the app with other devices.
 
 Render documents that a persistent disk is only available for a paid web service, while the service itself starts at US$7/month for 0.5 CPU and 512 MB RAM. Persistent disk storage is listed at US$0.25 per GB per month; this blueprint asks for 1 GB. Prices may change and tax or other usage charges may apply, so confirm the current total in the dashboard before creating it. A Render web service receives a public `onrender.com` subdomain and automatic TLS. Sources: [Render persistent disks](https://render.com/docs/disks), [Render web services](https://render.com/docs/web-services), [Render pricing](https://render.com/pricing).
 
-This project has not been pushed to GitHub or deployed. Deployment requires a repository connected to Render and a paid service with persistent storage. Do not proceed with service creation until the displayed price is acceptable.
+The project files are in the public repository `nelisiwe04/ApplyReadySA`, but the Render service has not been created. Deployment requires connecting the repository to Render and creating a paid service with persistent storage. Review the displayed price before creating it.
 
