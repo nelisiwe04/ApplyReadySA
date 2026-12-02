@@ -1,0 +1,8 @@
+applyready.db
+applyready.db-shm
+applyready.db-wal
+__pycache__/
+.venv/
+venv/
+.env
+
